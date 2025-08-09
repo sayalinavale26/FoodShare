@@ -21,10 +21,13 @@ app.use(cors());
 
 // MySQL Connection
 const db = mysql.createConnection({
-    host: 'localhost',
-    user: 'root',
-    password: 'root',
-    database: 'foodshare'
+    host: 'mysql-fs-qf-db-food-share.d.aivencloud.com',
+    user: 'avnadmin',
+    password: 'AVNS_8cqXXIf4aEL-b3VCy2o',
+    database: 'foodshare',
+    port: 10686,
+    charset: 'utf8mb4',
+    connectTimeout: timeout * 1000, // convert seconds to milliseconds if needed
 });
 
 db.connect((err) => {
